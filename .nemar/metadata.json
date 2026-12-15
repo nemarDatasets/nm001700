@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EmoKey Moments Muse EEG Dataset (EKM-ED): A Comprehensive Collection of Muse S EEG Data and Key Emotional Moments",
+  "description": "Raw 4-channel dry-electrode Muse S EEG (TP9, AF7, AF8, TP10) recorded from 47 participants while they watched four emotion-eliciting film clips targeting anger, fear, happiness and sadness. The BIDS conversion contains 180 continuous recordings (about 14.2 hours) sampled at 256 Hz, with events derived from Mind Monitor annotations such as blinks, jaw clenches and markers. The data support research on automatic emotion detection with consumer wearable EEG.",
+  "methods_description": "Participants watched film clips (American History X, Scream, Alive, Cry Freedom) while wearing a Muse S headband. Raw EEG was recorded at 256 Hz via the Mind Monitor app. The RAW_TP9/AF7/AF8/TP10 columns were converted to BrainVision float32, and the Elements column was converted to events.tsv.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Francisco M. Garcia-Moreno": {
       "orcid": "0000-0001-6366-3758",
@@ -19,6 +24,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Muse S"
+    },
+    {
+      "term": "emotion recognition"
+    },
+    {
+      "term": "wearable EEG"
+    },
+    {
+      "term": "dry electrodes"
+    },
+    {
+      "term": "film clips"
+    },
+    {
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.8431451",
@@ -36,14 +66,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EmoKey Moments Muse EEG Dataset (EKM-ED): A Comprehensive Collection of Muse S EEG Data and Key Emotional Moments",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "200 MB (181 files)"
   ],
@@ -54,32 +81,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Raw 4-channel dry-electrode Muse S EEG (TP9, AF7, AF8, TP10) recorded at 256 Hz from 47 participants while they watched four emotion-eliciting film clips (anger, fear, happiness, sadness). The BIDS release contains 180 continuous recordings (about 14.2 hours) converted from the Zenodo EmoKey Moments dataset, with events derived from Mind Monitor elements such as blinks, jaw clenches and markers. It supports research on wearable EEG-based emotion recognition.",
-  "methods_description": "Participants watched four film clips, one per target emotion (anger, fear, happiness, sadness), while wearing a Muse S headband. Raw EEG was recorded at 256 Hz through the Mind Monitor app. The RAW_TP9, RAW_AF7, RAW_AF8 and RAW_TP10 columns were converted to BrainVision float32, and the Mind Monitor Elements column was converted to events.tsv.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Muse S"
-    },
-    {
-      "term": "emotion recognition"
-    },
-    {
-      "term": "wearable devices"
-    },
-    {
-      "term": "film clips"
-    },
-    {
-      "term": "Emotions",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
-    },
-    {
-      "term": "dry electrodes"
-    }
-  ],
-  "source_hash": "6fa9cc1aa93b73bfb29835061925e0234a5d5558d45c9ca67a7e2e6a63d00b12"
+  "source_hash": "b24e0f06f3f6c0d8fcfdcb6d3a0d855fba475a67ed4abaa6fd1e2f356f11de2e"
 }
