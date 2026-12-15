@@ -1,0 +1,21 @@
+{
+  "TaskName": "Sadness",
+  "SamplingFrequency": 256.0,
+  "EEGReference": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 4,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "RecordingType": "continuous",
+  "RecordingDuration": 214.453,
+  "Manufacturer": "Interaxon",
+  "ManufacturersModelName": "Muse S",
+  "CapManufacturer": "Interaxon",
+  "CapManufacturersModelName": "Muse S",
+  "InstitutionName": "Universidad de Granada",
+  "TaskDescription": "Participant watched an emotion-eliciting film clip intended to elicit sadness."
+}

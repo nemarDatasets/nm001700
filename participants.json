@@ -1,0 +1,8 @@
+{
+  "participant_id": {
+    "Description": "Upstream participant ID zero-padded"
+  },
+  "video_order": {
+    "Description": "Order in which the four film clips were played, from the upstream order.txt of each participant"
+  }
+}

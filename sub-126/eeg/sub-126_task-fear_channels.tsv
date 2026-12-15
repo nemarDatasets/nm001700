@@ -1,0 +1,5 @@
+name	type	units	sampling_frequency	status
+TP9	EEG	n/a	256.0	good
+AF7	EEG	n/a	256.0	good
+AF8	EEG	n/a	256.0	good
+TP10	EEG	n/a	256.0	good

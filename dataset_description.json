@@ -1,0 +1,29 @@
+{
+  "Name": "EmoKey Moments Muse EEG Dataset (EKM-ED): A Comprehensive Collection of Muse S EEG Data and Key Emotional Moments",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Francisco M. Garcia-Moreno",
+    "Marta Badenes-Sastre"
+  ],
+  "Acknowledgements": "Data collected at Universidad de Granada and deposited on Zenodo by the authors.",
+  "HowToAcknowledge": "Cite the source dataset: Garcia-Moreno, F. M., & Badenes-Sastre, M. EmoKey Moments Muse EEG Dataset (EKM-ED). Zenodo. https://doi.org/10.5281/zenodo.8431451",
+  "EthicsApprovals": [
+    "The ethical consent for this dataset was provided by La Comisión de Ética en Investigación de la Universidad de Granada, as documented in the approval titled: 'DETECCIÓN AUTOMÁTICA DE LAS EMOCIONES BÁSICAS Y SU INFLUENCIA EN LA TOMA DE DECISIONES MEDIANTE WEARABLES Y MACHINE LEARNING' registered under 2100/CEIH/2021."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.8431451",
+      "URL": "https://doi.org/10.5281/zenodo.8431451",
+      "Version": "1.0"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Custom Python conversion (pandas, pybv)",
+      "Description": "Converted the RAW_TP9/AF7/AF8/TP10 columns of the upstream Mind Monitor CSV files to BrainVision binary float32; Mind Monitor Elements entries converted to events.tsv."
+    }
+  ],
+  "Version": "1.0.0"
+}

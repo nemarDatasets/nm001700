@@ -1,0 +1,11 @@
+{
+  "trial_type": {
+    "Description": "Mind Monitor Elements entry",
+    "Levels": {
+      "blink": "Muse/Mind Monitor detected blink; algorithm not documented upstream",
+      "jaw_clench": "Muse/Mind Monitor detected jaw clench; algorithm not documented upstream",
+      "marker_1": "Mind Monitor marker 1; meaning not documented upstream",
+      "marker_2": "Mind Monitor marker 2; meaning not documented upstream"
+    }
+  }
+}
