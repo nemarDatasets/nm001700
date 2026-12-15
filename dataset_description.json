@@ -10,11 +10,11 @@
   "Acknowledgements": "Data collected at Universidad de Granada and deposited on Zenodo by the authors.",
   "HowToAcknowledge": "Cite the source dataset: Garcia-Moreno, F. M., & Badenes-Sastre, M. EmoKey Moments Muse EEG Dataset (EKM-ED). Zenodo. https://doi.org/10.5281/zenodo.8431451",
   "EthicsApprovals": [
-    "This endeavor has received the green light from the Ethics Committee at the University of Granada, documented under the reference: 2100/CEIH/2021. The ethical consent for this dataset was provided by La Comisión de Ética en Investigación de la Universidad de Granada, as documented in the approval titled: 'DETECCIÓN AUTOMÁTICA DE LAS EMOCIONES BÁSICAS Y SU INFLUENCIA EN LA TOMA DE DECISIONES MEDIANTE WEARABLES Y MACHINE LEARNING' registered under 2100/CEIH/2021."
+    "This endeavor has received the green light from the Ethics Committee at the University of Granada, documented under the reference: 2100/CEIH/2021. The ethical consent for this dataset was provided by La Comisi\u00f3n de \u00c9tica en Investigaci\u00f3n de la Universidad de Granada, as documented in the approval titled: 'DETECCI\u00d3N AUTOM\u00c1TICA DE LAS EMOCIONES B\u00c1SICAS Y SU INFLUENCIA EN LA TOMA DE DECISIONES MEDIANTE WEARABLES Y MACHINE LEARNING' registered under 2100/CEIH/2021."
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.8431451",
+      "DOI": "10.5281/zenodo.8431451",
       "URL": "https://doi.org/10.5281/zenodo.8431451",
       "Version": "1.0"
     }
