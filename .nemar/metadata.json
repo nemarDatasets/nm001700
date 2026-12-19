@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EmoKey Moments Muse EEG Dataset (EKM-ED): A Comprehensive Collection of Muse S EEG Data and Key Emotional Moments",
-  "description": "Raw 4-channel dry-electrode Muse S EEG (TP9, AF7, AF8, TP10) recorded from 47 participants while they watched four emotion-eliciting film clips (anger, fear, happiness, sadness). The BIDS conversion contains 180 continuous recordings totaling about 14.2 hours, sampled at 256 Hz. Events derived from Mind Monitor annotations (blinks, jaw clenches, markers) are included. The dataset supports research on wearable EEG-based emotion recognition.",
-  "methods_description": "EEG was recorded with a Muse S headband via the Mind Monitor app at 256 Hz while participants watched four film clips, one per emotion. The RAW_TP9, RAW_AF7, RAW_AF8 and RAW_TP10 columns were converted to BrainVision float32. The Elements column was converted to events.tsv. Recordings with non-finite sample values were excluded.",
+  "description": "Raw 4-channel dry-electrode Muse S EEG (TP9, AF7, AF8, TP10) recorded from 47 participants while they watched four emotion-eliciting film clips (anger, fear, happiness, sadness). The BIDS conversion contains 180 continuous recordings totalling about 14.2 hours at 256 Hz, with events derived from Mind Monitor elements such as blinks, jaw clenches and markers. It supports research on wearable-based emotion recognition.",
+  "methods_description": "Participants watched four film clips, one per target emotion, while wearing a Muse S headband. Mind Monitor recorded the raw stream at 256 Hz. The RAW_TP9, RAW_AF7, RAW_AF8 and RAW_TP10 columns were converted to BrainVision float32 files. Mind Monitor Elements entries were converted to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,15 +26,7 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Emotions",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
+      "term": "EEG"
     },
     {
       "term": "Muse S"
@@ -43,13 +35,18 @@
       "term": "wearable EEG"
     },
     {
-      "term": "dry electrodes"
-    },
-    {
       "term": "emotion recognition"
     },
     {
       "term": "film clips"
+    },
+    {
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
+    },
+    {
+      "term": "dry electrodes"
     }
   ],
   "related_identifiers": [
@@ -79,11 +76,13 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "900b9e16d4ec176ba3a3de2d90dc9ba74a8d8313226c5eaf7e4e9c1279e45e24"
+  "source_hash": "1b1f58bf63514b3fd00168ea492381cf6f6c9195aa84e212958360cfcf612dbf"
 }
